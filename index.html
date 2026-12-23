@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Task Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div>
+            <h1>TaskFlow</h1>
+            <p>Organize your work. Achieve your goals.</p>
+        </div>
+        <span class="date">My Workspace</span>
+    </header>
+
+    <main class="container">
+
+        <section class="add-task-section">
+            <h2>Add New Task</h2>
+
+            <form class="task-form">
+                <input type="text"
+                       placeholder="Enter task title"
+                       aria-label="Task title">
+
+                <select aria-label="Select priority">
+                    <option>Low</option>
+                    <option selected>Medium</option>
+                    <option>High</option>
+                </select>
+
+                <button type="button">+ Add Task</button>
+            </form>
+        </section>
+
+        <section class="board">
+
+            <!-- TO DO COLUMN -->
+            <div class="column">
+                <div class="column-header">
+                    <h2>To Do</h2>
+                    <span class="count">3</span>
+                </div>
+
+                <article class="task-card">
+                    <h3>Design Homepage</h3>
+                    <p>Create the homepage layout.</p>
+                    <span class="priority priority-high">High</span>
+                    <p class="due-date">Due: 25 Dec 2026</p>
+                </article>
+
+                <article class="task-card">
+                    <h3>Prepare Documentation</h3>
+                    <p>Write project documentation.</p>
+                    <span class="priority priority-medium">Medium</span>
+                    <p class="due-date">Due: 27 Dec 2026</p>
+                </article>
+
+                <article class="task-card">
+                    <h3>Collect Requirements</h3>
+                    <p>Gather project requirements.</p>
+                    <span class="priority priority-low">Low</span>
+                    <p class="due-date">Due: 29 Dec 2026</p>
+                </article>
+            </div>
+
+            <!-- IN PROGRESS COLUMN -->
+            <div class="column">
+                <div class="column-header">
+                    <h2>In Progress</h2>
+                    <span class="count">2</span>
+                </div>
+
+                <article class="task-card">
+                    <h3>Develop Dashboard</h3>
+                    <p>Build the dashboard interface.</p>
+                    <span class="priority priority-high">High</span>
+                    <p class="due-date">Due: 26 Dec 2026</p>
+                </article>
+
+                <article class="task-card">
+                    <h3>Style Task Cards</h3>
+                    <p>Apply CSS styling to cards.</p>
+                    <span class="priority priority-medium">Medium</span>
+                    <p class="due-date">Due: 28 Dec 2026</p>
+                </article>
+            </div>
+
+            <!-- DONE COLUMN -->
+            <div class="column">
+                <div class="column-header">
+                    <h2>Done</h2>
+                    <span class="count">2</span>
+                </div>
+
+                <article class="task-card">
+                    <h3>Create Project Folder</h3>
+                    <p>Set up the project structure.</p>
+                    <span class="priority priority-low">Low</span>
+                    <p class="due-date">Completed</p>
+                </article>
+
+                <article class="task-card">
+                    <h3>Setup HTML Files</h3>
+                    <p>Create the basic HTML structure.</p>
+                    <span class="priority priority-medium">Medium</span>
+                    <p class="due-date">Completed</p>
+                </article>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>© 2026 TaskFlow | Stay Organized, Stay Productive</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
